@@ -1,7 +1,6 @@
-# License Plate Recognition
+# Overview
 License Plate App (OpenAlpr) was successfully sapphirized to work both on device and server, all via Sapphire kernel.
 
-## Note
 1. License plate recognition app reads the plate information from the picture taken on Android.
 2. You can choose to run the algorithm at device or cloud server.
 3. The cloud docker image already exists and runs on AWS EC2. To build it on cloud server from source code, it needs different repository from android app repository.
