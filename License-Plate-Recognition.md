@@ -1,4 +1,4 @@
-# Overview
+## Overview
 License Plate App (OpenAlpr) was successfully sapphirized to work both on device and server, all via Sapphire kernel.
 
 1. License plate recognition app reads the plate information from the picture taken on Android.
@@ -11,7 +11,7 @@ TODO:
 1. Code clean up.
 2. Test whether it works with sapphire-core.jar instead of import.
 
-## Branches
+## Source Code Branches
 LicensePlateAndroid: This is source code to deploy the app into Android device.
 LicensePlateServer: This is source code to deploy the algorithm on the server (e.g., Ubuntu at EC2).
 
