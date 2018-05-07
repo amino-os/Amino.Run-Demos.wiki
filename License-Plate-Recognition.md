@@ -134,15 +134,6 @@ For a powerful device (Huawei Mate), Sapphire showed server side processing can 
 | Native call time | 9.06 | 3.61 |
 | # of Plates found | 45 | 47 |
 
-## TODO
-Deployment manager that will decide where to process depending on the configuration.
-
-## Update history
-* (3/13/2018) Code was merged for device and server. Image is resized. Device can run Sapphire kernel.
-* (2/28/2018) License plate works both on device and server.
-* (2/2/2018) We moved on to use OpenAlpr as EasyPR is limited to a small box and Chinese plates only. OpenAlpr provides rich set of configuration with an ability to process multiple plates in a full size picture.
-* (1/30/2018) We decided to go first with EasyPR which was tested to work. Processing speed is a core concern (takes short time) and needs to be tested with a large picture.
-
 ## Core Issues Considered
 1. Short processing time: If processing takes very short time (e.g., less than 500 milliseconds), demo may not be meaningful. Bigger size of image can be considered for testing if processing time is reasonably slow.
 2. Code offloading for OpenCV: It may not be feasible to serialize the object to push to the server due to its dependency on C++ library. In such a case, the server will have to start without preserved state.
