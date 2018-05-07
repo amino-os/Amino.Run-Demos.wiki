@@ -1,4 +1,4 @@
-# Overview
+## Overview
 License Plate App (OpenAlpr) was successfully sapphirized to work both on device and server, all via Sapphire kernel.
 
 1. License plate recognition app reads the plate information from the picture taken on Android.
