@@ -17,9 +17,9 @@ For EC2, it is better to upgrade from 16.04. If network fails after upgrade, add
 2. Install OpenVPN (refer to NAT document in DCAP).
 #### Docker Image
 ```bash
-#Update docker images of Go game to the server.
-#Update OMS and Cloud scripts to use the new VPN IP (e.g., 10.8.0.1).
-#Load the docker image: docker load < oms.img
+1. Update docker images of Go game to the server.
+2. Update OMS and Cloud scripts to use the new VPN IP (e.g., 10.8.0.1).
+3. Load the docker image: docker load < oms.img
 ```
 ### Install android-pachi application to android device
 The target android device must be ARM based
