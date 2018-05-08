@@ -6,6 +6,21 @@ Game of Go program is well considered as an area of AI/neural network applicatio
 <br/>Our goal is to convert the original Pachi android application (after bringing it up to date by porting the neural-network-enabled engine to ARM arch) to the one being able to render go plays on android device and cloud host both, to demonstrate the performance gain made by shifting computation to remote cloud host - all is done in transparent means which is one of the features of Sapphire model.
 
 ## Instructions of preparing demo system
+
+### Server Requirement
+Ubuntu 17.04 and above is required to run Caffe (deep learning framework) in cloud server.
+
+#### Upgrade
+For EC2, it is better to upgrade from 16.04. If network fails after upgrade, add a nameserver at /etc/resolv.conf (e.g., 8.8.8.8 - Google name server). You may also need to edit /etc/hosts and add 127.0.0.1 ip-172-31-1-233 (replace the latter IP address with your own private IP address assigned by EC2). Check /etc/NetworkManager/NetworkManager.conf whether it has dns=default.
+#### Other Software
+1. Install Docker-CE.
+2. Install OpenVPN (refer to NAT document in DCAP).
+#### Docker Image
+```bash
+#Update docker images of Go game to the server.
+#Update OMS and Cloud scripts to use the new VPN IP (e.g., 10.8.0.1).
+#Load the docker image: docker load < oms.img
+```
 ### Install android-pachi application to android device
 The target android device must be ARM based
 build the android-pachi project and locate the application package (app-debug.apk);
